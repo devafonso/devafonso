@@ -1,7 +1,7 @@
 
-- 🔥 Junior Web Developer 
+- 🔥 Full Stack Web Developer 
 
-- 🔭 I’m currently working at Gtrigueiro Tecnologia
+- 🔭 I’m currently working at IDEMA
 
 - 💬 Learning **JavaScript, SQL, Vue.JS, Php **
 
